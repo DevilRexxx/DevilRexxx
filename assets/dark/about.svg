@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="278" viewBox="0 0 900 278" fill="none" role="img">
+  <style>
+    @keyframes sqBuild {
+      0% { opacity: 0.08; }
+      7% { opacity: 1; }
+      72% { opacity: 1; }
+      81% { opacity: 0.08; }
+      100% { opacity: 0.08; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.15; }
+    }
+    .cursor { animation: blinkCursor 1.1s steps(1, end) infinite; }
+    .b0 { animation: sqBuild 9.0s ease-in-out 0.00s infinite both; }
+    .b1 { animation: sqBuild 9.0s ease-in-out 0.09s infinite both; }
+    .b2 { animation: sqBuild 9.0s ease-in-out 0.17s infinite both; }
+    .b3 { animation: sqBuild 9.0s ease-in-out 0.26s infinite both; }
+    .b4 { animation: sqBuild 9.0s ease-in-out 0.35s infinite both; }
+    .b5 { animation: sqBuild 9.0s ease-in-out 0.43s infinite both; }
+    .b6 { animation: sqBuild 9.0s ease-in-out 0.52s infinite both; }
+    .b7 { animation: sqBuild 9.0s ease-in-out 0.61s infinite both; }
+    .b8 { animation: sqBuild 9.0s ease-in-out 0.70s infinite both; }
+    .b9 { animation: sqBuild 9.0s ease-in-out 0.78s infinite both; }
+    .b10 { animation: sqBuild 9.0s ease-in-out 0.87s infinite both; }
+    .b11 { animation: sqBuild 9.0s ease-in-out 0.96s infinite both; }
+    .b12 { animation: sqBuild 9.0s ease-in-out 1.04s infinite both; }
+    .b13 { animation: sqBuild 9.0s ease-in-out 1.13s infinite both; }
+    .b14 { animation: sqBuild 9.0s ease-in-out 1.22s infinite both; }
+    .b15 { animation: sqBuild 9.0s ease-in-out 1.30s infinite both; }
+    .b16 { animation: sqBuild 9.0s ease-in-out 1.39s infinite both; }
+    .b17 { animation: sqBuild 9.0s ease-in-out 1.48s infinite both; }
+    .b18 { animation: sqBuild 9.0s ease-in-out 1.57s infinite both; }
+    .b19 { animation: sqBuild 9.0s ease-in-out 1.65s infinite both; }
+    .b20 { animation: sqBuild 9.0s ease-in-out 1.74s infinite both; }
+    .b21 { animation: sqBuild 9.0s ease-in-out 1.83s infinite both; }
+    .b22 { animation: sqBuild 9.0s ease-in-out 1.91s infinite both; }
+    .b23 { animation: sqBuild 9.0s ease-in-out 2.00s infinite both; }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="277" rx="12" fill="#0d0a17" stroke="#2a1e4a"/>
+  <rect x="14" y="1" width="872" height="1" fill="#6d28d9" opacity="0.35"/>
+  <rect x="20" y="16" width="10" height="10" rx="2" fill="#a855f7"/>
+  <rect x="23" y="19" width="4" height="4" rx="0.8" fill="#d8b4fe"/>
+  <text x="38" y="25" fill="#f5efff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700">about</text>
+  <text x="88" y="25" fill="#9c8ec7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5">git log --graph --oneline</text>
+  <text x="880" y="25" text-anchor="end" fill="#5f5285" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">6 commits</text>
+  <line x1="20" y1="38" x2="880" y2="38" stroke="#2a1e4a" stroke-width="1"/>
+  <line x1="36" y1="58" x2="36" y2="228" stroke="#4c1d95" stroke-width="2.5"/>
+  <path d="M 36 58 C 50 66, 50 82, 36 92" stroke="#a855f7" stroke-width="1.8" fill="none" opacity="0.7"/>
+  <rect class="b0" x="31" y="53" width="10" height="10" rx="2.5" fill="#e879f9" stroke="#0d0a17" stroke-width="1.5"/>
+  <text class="b0" x="58" y="62" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">0x7c3e7</text>
+  <rect class="b0" x="126" y="48" width="102" height="18" rx="4" fill="#1d1436" stroke="#4c2889"/>
+  <text class="b0" x="134" y="61" fill="#e879f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700">(HEAD -&gt; main)</text>
+  <text class="b0" x="238" y="62" fill="#f5efff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">Built 11+ offline developer studios (LocalDB, VectorForge, CSSForge)</text>
+  <text class="b0" x="876" y="62" text-anchor="end" fill="#5f5285" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">Dec 2026</text>
+  <rect class="b3" x="31" y="87" width="10" height="10" rx="2.5" fill="#a855f7" stroke="#0d0a17" stroke-width="1.5"/>
+  <text class="b3" x="58" y="96" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">5d08c6e</text>
+  <text class="b3" x="126" y="96" fill="#f5efff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">Crafted botanical-point-cloud &amp; ASCII 3D WebGL experiments</text>
+  <text class="b3" x="876" y="96" text-anchor="end" fill="#5f5285" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">Dec 2026</text>
+  <rect class="b6" x="31" y="121" width="10" height="10" rx="2.5" fill="#a855f7" stroke="#0d0a17" stroke-width="1.5"/>
+  <text class="b6" x="58" y="130" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">d9c64d6</text>
+  <text class="b6" x="126" y="130" fill="#f5efff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">Shipped mini-military &amp; browser arcade games in TypeScript/JS</text>
+  <text class="b6" x="876" y="130" text-anchor="end" fill="#5f5285" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">Dec 2026</text>
+  <rect class="b9" x="31" y="155" width="10" height="10" rx="2.5" fill="#a855f7" stroke="#0d0a17" stroke-width="1.5"/>
+  <text class="b9" x="58" y="164" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">abc4d61</text>
+  <text class="b9" x="126" y="164" fill="#f5efff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">Built APKEditorProPlus &amp; AirTouchControle in Kotlin/Android</text>
+  <text class="b9" x="876" y="164" text-anchor="end" fill="#5f5285" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">Nov 2026</text>
+  <rect class="b12" x="31" y="189" width="10" height="10" rx="2.5" fill="#a855f7" stroke="#0d0a17" stroke-width="1.5"/>
+  <text class="b12" x="58" y="198" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">0x8c796</text>
+  <text class="b12" x="126" y="198" fill="#f5efff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">Developed CodeCraft IDE &amp; backend REST services in Node.js</text>
+  <text class="b12" x="876" y="198" text-anchor="end" fill="#5f5285" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">Nov 2026</text>
+  <rect class="b15" x="31" y="223" width="10" height="10" rx="2.5" fill="#a855f7" stroke="#0d0a17" stroke-width="1.5"/>
+  <text class="b15" x="58" y="232" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">52940e8</text>
+  <text class="b15" x="126" y="232" fill="#f5efff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12">init: Full stack &amp; Android developer (@DevilRexxx)</text>
+  <text class="b15" x="876" y="232" text-anchor="end" fill="#5f5285" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">Feb 2023</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" fill="none" role="img">
+  <style>
+    @keyframes sqBuild {
+      0% { opacity: 0.08; }
+      7% { opacity: 1; }
+      72% { opacity: 1; }
+      81% { opacity: 0.08; }
+      100% { opacity: 0.08; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.15; }
+    }
+    .cursor { animation: blinkCursor 1.1s steps(1, end) infinite; }
+    .b0 { animation: sqBuild 9.0s ease-in-out 0.00s infinite both; }
+    .b1 { animation: sqBuild 9.0s ease-in-out 0.09s infinite both; }
+    .b2 { animation: sqBuild 9.0s ease-in-out 0.17s infinite both; }
+    .b3 { animation: sqBuild 9.0s ease-in-out 0.26s infinite both; }
+    .b4 { animation: sqBuild 9.0s ease-in-out 0.35s infinite both; }
+    .b5 { animation: sqBuild 9.0s ease-in-out 0.43s infinite both; }
+    .b6 { animation: sqBuild 9.0s ease-in-out 0.52s infinite both; }
+    .b7 { animation: sqBuild 9.0s ease-in-out 0.61s infinite both; }
+    .b8 { animation: sqBuild 9.0s ease-in-out 0.70s infinite both; }
+    .b9 { animation: sqBuild 9.0s ease-in-out 0.78s infinite both; }
+    .b10 { animation: sqBuild 9.0s ease-in-out 0.87s infinite both; }
+    .b11 { animation: sqBuild 9.0s ease-in-out 0.96s infinite both; }
+    .b12 { animation: sqBuild 9.0s ease-in-out 1.04s infinite both; }
+    .b13 { animation: sqBuild 9.0s ease-in-out 1.13s infinite both; }
+    .b14 { animation: sqBuild 9.0s ease-in-out 1.22s infinite both; }
+    .b15 { animation: sqBuild 9.0s ease-in-out 1.30s infinite both; }
+    .b16 { animation: sqBuild 9.0s ease-in-out 1.39s infinite both; }
+    .b17 { animation: sqBuild 9.0s ease-in-out 1.48s infinite both; }
+    .b18 { animation: sqBuild 9.0s ease-in-out 1.57s infinite both; }
+    .b19 { animation: sqBuild 9.0s ease-in-out 1.65s infinite both; }
+    .b20 { animation: sqBuild 9.0s ease-in-out 1.74s infinite both; }
+    .b21 { animation: sqBuild 9.0s ease-in-out 1.83s infinite both; }
+    .b22 { animation: sqBuild 9.0s ease-in-out 1.91s infinite both; }
+    .b23 { animation: sqBuild 9.0s ease-in-out 2.00s infinite both; }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="43" rx="12" fill="#0d0a17" stroke="#2a1e4a"/>
+  <rect x="14" y="1" width="872" height="1" fill="#6d28d9" opacity="0.35"/>
+  <rect x="20" y="16" width="10" height="10" rx="2" fill="#a855f7"/>
+  <rect x="23" y="19" width="4" height="4" rx="0.8" fill="#d8b4fe"/>
+  <text x="38" y="25" fill="#f5efff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700">projects</text>
+  <text x="112" y="25" fill="#9c8ec7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5">gh repo list --top 4</text>
+  <text x="880" y="25" text-anchor="end" fill="#5f5285" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">click card to open repo</text>
+</svg>

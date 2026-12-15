@@ -1,0 +1,76 @@
+{
+  "username": "DevilRexxx",
+  "display_name": "DEVIL REXXX",
+  "tagline": "Full stack & Android developer crafting interactive web & dev tools",
+  "location": "GitHub • @DevilRexxx",
+  "terminal_status": "builder of offline dev studios, games & 3D web experiences",
+  "theme": "cyber-purple",
+  "about_log": [
+    {
+      "hash": "0x7c3e7",
+      "branch": "HEAD -> main",
+      "message": "Built 11+ offline developer studios (LocalDB, VectorForge, CSSForge)",
+      "date": "Dec 2026"
+    },
+    {
+      "hash": "5d08c6e",
+      "branch": "",
+      "message": "Crafted botanical-point-cloud & ASCII 3D WebGL experiments",
+      "date": "Dec 2026"
+    },
+    {
+      "hash": "d9c64d6",
+      "branch": "",
+      "message": "Shipped mini-military & browser arcade games in TypeScript/JS",
+      "date": "Dec 2026"
+    },
+    {
+      "hash": "abc4d61",
+      "branch": "",
+      "message": "Built APKEditorProPlus & AirTouchControle in Kotlin/Android",
+      "date": "Nov 2026"
+    },
+    {
+      "hash": "0x8c796",
+      "branch": "",
+      "message": "Developed CodeCraft IDE & backend REST services in Node.js",
+      "date": "Nov 2026"
+    },
+    {
+      "hash": "52940e8",
+      "branch": "",
+      "message": "init: Full stack & Android developer (@DevilRexxx)",
+      "date": "Feb 2023"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "Kotlin",
+    "HTML5",
+    "CSS3",
+    "Tailwind",
+    "React",
+    "Node.js",
+    "Three.js",
+    "Vite",
+    "SQLite",
+    "Canvas 2D",
+    "WebGL",
+    "Android",
+    "Git",
+    "GitHub"
+  ],
+  "featured_repos": [
+    "LocalDB-Studio",
+    "VectorForge",
+    "ReadmeCraft",
+    "GitFlow-Visualizer"
+  ],
+  "social_links": [
+    { "label": "GitHub", "url": "https://github.com/DevilRexxx" },
+    { "label": "Repositories", "url": "https://github.com/DevilRexxx?tab=repositories" },
+    { "label": "VectorForge", "url": "https://github.com/DevilRexxx/VectorForge" },
+    { "label": "LocalDB-Studio", "url": "https://github.com/DevilRexxx/LocalDB-Studio" }
+  ]
+}

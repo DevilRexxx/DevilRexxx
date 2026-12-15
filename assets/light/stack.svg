@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" fill="none" role="img">
+  <style>
+    @keyframes sqBuild {
+      0% { opacity: 0.08; }
+      7% { opacity: 1; }
+      72% { opacity: 1; }
+      81% { opacity: 0.08; }
+      100% { opacity: 0.08; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.15; }
+    }
+    .cursor { animation: blinkCursor 1.1s steps(1, end) infinite; }
+    .b0 { animation: sqBuild 9.0s ease-in-out 0.00s infinite both; }
+    .b1 { animation: sqBuild 9.0s ease-in-out 0.09s infinite both; }
+    .b2 { animation: sqBuild 9.0s ease-in-out 0.17s infinite both; }
+    .b3 { animation: sqBuild 9.0s ease-in-out 0.26s infinite both; }
+    .b4 { animation: sqBuild 9.0s ease-in-out 0.35s infinite both; }
+    .b5 { animation: sqBuild 9.0s ease-in-out 0.43s infinite both; }
+    .b6 { animation: sqBuild 9.0s ease-in-out 0.52s infinite both; }
+    .b7 { animation: sqBuild 9.0s ease-in-out 0.61s infinite both; }
+    .b8 { animation: sqBuild 9.0s ease-in-out 0.70s infinite both; }
+    .b9 { animation: sqBuild 9.0s ease-in-out 0.78s infinite both; }
+    .b10 { animation: sqBuild 9.0s ease-in-out 0.87s infinite both; }
+    .b11 { animation: sqBuild 9.0s ease-in-out 0.96s infinite both; }
+    .b12 { animation: sqBuild 9.0s ease-in-out 1.04s infinite both; }
+    .b13 { animation: sqBuild 9.0s ease-in-out 1.13s infinite both; }
+    .b14 { animation: sqBuild 9.0s ease-in-out 1.22s infinite both; }
+    .b15 { animation: sqBuild 9.0s ease-in-out 1.30s infinite both; }
+    .b16 { animation: sqBuild 9.0s ease-in-out 1.39s infinite both; }
+    .b17 { animation: sqBuild 9.0s ease-in-out 1.48s infinite both; }
+    .b18 { animation: sqBuild 9.0s ease-in-out 1.57s infinite both; }
+    .b19 { animation: sqBuild 9.0s ease-in-out 1.65s infinite both; }
+    .b20 { animation: sqBuild 9.0s ease-in-out 1.74s infinite both; }
+    .b21 { animation: sqBuild 9.0s ease-in-out 1.83s infinite both; }
+    .b22 { animation: sqBuild 9.0s ease-in-out 1.91s infinite both; }
+    .b23 { animation: sqBuild 9.0s ease-in-out 2.00s infinite both; }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="225" rx="12" fill="#ffffff" stroke="#e2d4fc"/>
+  <rect x="14" y="1" width="872" height="1" fill="#8b5cf6" opacity="0.35"/>
+  <rect x="20" y="16" width="10" height="10" rx="2" fill="#7c3aed"/>
+  <rect x="23" y="19" width="4" height="4" rx="0.8" fill="#6d28d9"/>
+  <text x="38" y="25" fill="#1b0e33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700">stack</text>
+  <text x="88" y="25" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5">ls ~/stack | wc -l  16</text>
+  <text x="880" y="25" text-anchor="end" fill="#9c88c4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">core toolkit</text>
+  <line x1="20" y1="38" x2="880" y2="38" stroke="#e2d4fc" stroke-width="1"/>
+  <g class="b0">
+    <rect x="20" y="50" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="55.0" y="62" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="69.0" y="80.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">TS</text>
+    <text x="69.0" y="106" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">TypeScript</text>
+  </g>
+  <g class="b2">
+    <rect x="129" y="50" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="164.0" y="62" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="178.0" y="80.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">JS</text>
+    <text x="178.0" y="106" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">JavaScript</text>
+  </g>
+  <g class="b4">
+    <rect x="238" y="50" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="273.0" y="62" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="287.0" y="80.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">KT</text>
+    <text x="287.0" y="106" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">Kotlin</text>
+  </g>
+  <g class="b6">
+    <rect x="347" y="50" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="382.0" y="62" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="396.0" y="80.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">H5</text>
+    <text x="396.0" y="106" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">HTML5</text>
+  </g>
+  <g class="b8">
+    <rect x="456" y="50" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="491.0" y="62" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="505.0" y="80.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">C3</text>
+    <text x="505.0" y="106" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">CSS3</text>
+  </g>
+  <g class="b10">
+    <rect x="565" y="50" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="600.0" y="62" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="614.0" y="80.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">TW</text>
+    <text x="614.0" y="106" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">Tailwind</text>
+  </g>
+  <g class="b12">
+    <rect x="674" y="50" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="709.0" y="62" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><circle cx="723.0" cy="76" r="2.5" fill="#a21caf"/><ellipse cx="723.0" cy="76" rx="10" ry="4" stroke="#7c3aed" stroke-width="1.3" fill="none"/><ellipse cx="723.0" cy="76" rx="10" ry="4" stroke="#7c3aed" stroke-width="1.3" fill="none" transform="rotate(60 723.0 76)"/><ellipse cx="723.0" cy="76" rx="10" ry="4" stroke="#7c3aed" stroke-width="1.3" fill="none" transform="rotate(120 723.0 76)"/>
+    <text x="723.0" y="106" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">React</text>
+  </g>
+  <g class="b14">
+    <rect x="783" y="50" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="818.0" y="62" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="832.0" y="80.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">ND</text>
+    <text x="832.0" y="106" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">Node.js</text>
+  </g>
+  <g class="b16">
+    <rect x="20" y="130" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="55.0" y="142" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><polygon points="69.0,147 78.0,163 60.0,163" stroke="#a21caf" stroke-width="1.5" fill="none"/><polygon points="69.0,153 73.5,161 64.5,161" fill="#7c3aed" opacity="0.7"/>
+    <text x="69.0" y="186" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">Three.js</text>
+  </g>
+  <g class="b18">
+    <rect x="129" y="130" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="164.0" y="142" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="178.0" y="160.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">VT</text>
+    <text x="178.0" y="186" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">Vite</text>
+  </g>
+  <g class="b20">
+    <rect x="238" y="130" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="273.0" y="142" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><ellipse cx="287.0" cy="151" rx="8" ry="3" stroke="#7c3aed" stroke-width="1.4" fill="none"/><path d="M 279.0 151 V 161 A 8 3 0 0 0 295.0 161 V 151" stroke="#7c3aed" stroke-width="1.4" fill="none"/><path d="M 279.0 156 A 8 3 0 0 0 295.0 156" stroke="#a21caf" stroke-width="1.2" fill="none"/>
+    <text x="287.0" y="186" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">SQLite</text>
+  </g>
+  <g class="b22">
+    <rect x="347" y="130" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="382.0" y="142" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="396.0" y="160.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">2D</text>
+    <text x="396.0" y="186" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">Canvas 2D</text>
+  </g>
+  <g class="b0">
+    <rect x="456" y="130" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="491.0" y="142" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><polygon points="505.0,147 514.0,163 496.0,163" stroke="#a21caf" stroke-width="1.5" fill="none"/><polygon points="505.0,153 509.5,161 500.5,161" fill="#7c3aed" opacity="0.7"/>
+    <text x="505.0" y="186" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">WebGL</text>
+  </g>
+  <g class="b2">
+    <rect x="565" y="130" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="600.0" y="142" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="614.0" y="160.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">AD</text>
+    <text x="614.0" y="186" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">Android</text>
+  </g>
+  <g class="b4">
+    <rect x="674" y="130" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="709.0" y="142" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><line x1="719.0" y1="149" x2="719.0" y2="163" stroke="#a21caf" stroke-width="1.8"/><path d="M 719.0 154 L 728.0 160" stroke="#7c3aed" stroke-width="1.6"/><circle cx="719.0" cy="150" r="2.3" fill="#a21caf"/><circle cx="719.0" cy="162" r="2.3" fill="#7c3aed"/><circle cx="728.0" cy="160" r="2.3" fill="#7c3aed"/>
+    <text x="723.0" y="186" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">Git</text>
+  </g>
+  <g class="b6">
+    <rect x="783" y="130" width="98" height="70" rx="8" fill="#f8f4ff" stroke="#e2d4fc"/>
+    <rect x="818.0" y="142" width="28" height="28" rx="6" fill="#f1e8ff" stroke="#c4b5fd"/><text x="832.0" y="160.5" text-anchor="middle" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">GH</text>
+    <text x="832.0" y="186" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">GitHub</text>
+  </g>
+</svg>
