@@ -41,19 +41,12 @@
   <rect class="b15" x="16" y="1" width="64" height="2" rx="1" fill="#a21caf"/>
   <rect class="b15" x="18" y="18" width="12" height="12" rx="3" fill="#7c3aed"/>
   <rect class="b15" x="22" y="22" width="4" height="4" rx="1" fill="#ffffff"/>
-  <text x="38" y="28" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800">GitFlow-Visualizer</text>
+  <text x="38" y="28" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="800">Bouquet-Wishes</text>
   <rect x="374" y="15" width="50" height="18" rx="9" fill="#f1e8ff" stroke="#c4b5fd"/>
   <text x="399" y="27" text-anchor="middle" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10">Public</text>
-  <text x="18" y="54" fill="#64508f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Interactive Git Branching DAG Visualizer, Terminal</text>
-  <text x="18" y="72" fill="#64508f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Simulator &amp; Workflow Challenge Playground</text>
-  <rect class="b15" x="18" y="98" width="86" height="20" rx="5" fill="#f8f4ff" stroke="#e2d4fc"/>
+  <text x="18" y="54" fill="#64508f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Interactive software project on GitHub.</text>
+  <rect class="b15" x="18" y="98" width="45" height="20" rx="5" fill="#f8f4ff" stroke="#e2d4fc"/>
   <rect x="24" y="105" width="6" height="6" rx="1.5" fill="#7c3aed"/>
-  <text x="34" y="112" fill="#1b0e33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">TypeScript</text>
-  <rect class="b17" x="112" y="98" width="38" height="20" rx="5" fill="#f8f4ff" stroke="#e2d4fc"/>
-  <rect x="118" y="105" width="6" height="6" rx="1.5" fill="#c026d3"/>
-  <text x="128" y="112" fill="#1b0e33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">CSS</text>
-  <rect class="b19" x="158" y="98" width="45" height="20" rx="5" fill="#f8f4ff" stroke="#e2d4fc"/>
-  <rect x="164" y="105" width="6" height="6" rx="1.5" fill="#5b21b6"/>
-  <text x="174" y="112" fill="#1b0e33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">HTML</text>
+  <text x="34" y="112" fill="#1b0e33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5">HTML</text>
   <text x="424" y="112" text-anchor="end" fill="#9c88c4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">★ 0</text>
 </svg>

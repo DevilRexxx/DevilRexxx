@@ -46,32 +46,32 @@
   <img alt="Featured Projects" src="./assets/dark/projects-header.svg" width="100%">
 </picture>
 
-<a href="https://github.com/DevilRexxx/LocalDB-Studio">
+<a href="https://github.com/DevilRexxx/ascii-lilies">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-0.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/light/project-0.svg">
-    <img alt="LocalDB-Studio" src="./assets/dark/project-0.svg" width="49.2%">
+    <img alt="ascii-lilies" src="./assets/dark/project-0.svg" width="49.2%">
   </picture>
 </a>
-<a href="https://github.com/DevilRexxx/VectorForge">
+<a href="https://github.com/DevilRexxx/ascii-studio">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-1.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/light/project-1.svg">
-    <img alt="VectorForge" src="./assets/dark/project-1.svg" width="49.2%">
+    <img alt="ascii-studio" src="./assets/dark/project-1.svg" width="49.2%">
   </picture>
 </a>
-<a href="https://github.com/DevilRexxx/ReadmeCraft">
+<a href="https://github.com/DevilRexxx/botanical-point-cloud">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-2.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/light/project-2.svg">
-    <img alt="ReadmeCraft" src="./assets/dark/project-2.svg" width="49.2%">
+    <img alt="botanical-point-cloud" src="./assets/dark/project-2.svg" width="49.2%">
   </picture>
 </a>
-<a href="https://github.com/DevilRexxx/GitFlow-Visualizer">
+<a href="https://github.com/DevilRexxx/Bouquet-Wishes">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/project-3.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/light/project-3.svg">
-    <img alt="GitFlow-Visualizer" src="./assets/dark/project-3.svg" width="49.2%">
+    <img alt="Bouquet-Wishes" src="./assets/dark/project-3.svg" width="49.2%">
   </picture>
 </a>
 

@@ -6,14 +6,100 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/67279687?u=c41abc3682552a4606fe76384feda4845f6560b6&v=4",
   "url": "https://github.com/DevilRexxx",
   "followers": {
-    "totalCount": 0
+    "totalCount": 1
   },
   "following": {
     "totalCount": 1
   },
   "repositories": {
-    "totalCount": 27,
+    "totalCount": 30,
     "nodes": [
+      {
+        "name": "sparkle-rose-bouquet",
+        "description": null,
+        "url": "https://github.com/DevilRexxx/sparkle-rose-bouquet",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "isPrivate": false,
+        "pushedAt": "2026-12-15T18:53:41Z",
+        "primaryLanguage": {
+          "name": "HTML",
+          "color": "#e34c26"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 55114,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "love-heart-20-languages",
+        "description": "Animated red heart of 'I love you' in 20 different languages on pure black canvas",
+        "url": "https://github.com/DevilRexxx/love-heart-20-languages",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "isPrivate": false,
+        "pushedAt": "2026-12-15T18:47:38Z",
+        "primaryLanguage": {
+          "name": "HTML",
+          "color": "#e34c26"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 15293,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "language-of-love",
+        "description": "Interactive 3D Three.js rose sculpted from 22,186 'I love you' sentences across 117 languages",
+        "url": "https://github.com/DevilRexxx/language-of-love",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "isPrivate": false,
+        "pushedAt": "2026-12-15T17:27:03Z",
+        "primaryLanguage": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 50348,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 4190,
+              "node": {
+                "name": "CSS",
+                "color": "#663399"
+              }
+            },
+            {
+              "size": 952,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
       {
         "name": "DevilRexxx",
         "description": "Animated Cyber Purple pixel-square GitHub profile dashboard",
@@ -21,7 +107,7 @@
         "stargazerCount": 0,
         "forkCount": 0,
         "isPrivate": false,
-        "pushedAt": "2026-12-15T15:53:21Z",
+        "pushedAt": "2026-12-15T15:53:46Z",
         "primaryLanguage": {
           "name": "Python",
           "color": "#3572A5"
@@ -93,7 +179,7 @@
         "stargazerCount": 0,
         "forkCount": 0,
         "isPrivate": false,
-        "pushedAt": "2026-12-15T15:23:06Z",
+        "pushedAt": "2026-12-15T16:10:40Z",
         "primaryLanguage": {
           "name": "HTML",
           "color": "#e34c26"
@@ -101,7 +187,7 @@
         "languages": {
           "edges": [
             {
-              "size": 104170,
+              "size": 112729,
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
@@ -878,16 +964,134 @@
     ]
   },
   "pinnedItems": {
-    "nodes": []
+    "nodes": [
+      {
+        "name": "ascii-lilies",
+        "description": null,
+        "url": "https://github.com/DevilRexxx/ascii-lilies",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "primaryLanguage": {
+          "name": "HTML",
+          "color": "#e34c26"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 37310,
+              "node": {
+                "name": "HTML"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "ascii-studio",
+        "description": "Real-time Image & Video to Glowing ASCII Art Studio with Cinematic Reveal Animations \u2014 by DevilRexxx",
+        "url": "https://github.com/DevilRexxx/ascii-studio",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "primaryLanguage": {
+          "name": "HTML",
+          "color": "#e34c26"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 78701,
+              "node": {
+                "name": "HTML"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "botanical-point-cloud",
+        "description": null,
+        "url": "https://github.com/DevilRexxx/botanical-point-cloud",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "primaryLanguage": {
+          "name": "HTML",
+          "color": "#e34c26"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 112729,
+              "node": {
+                "name": "HTML"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Bouquet-Wishes",
+        "description": null,
+        "url": "https://github.com/DevilRexxx/Bouquet-Wishes",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "primaryLanguage": {
+          "name": "HTML",
+          "color": "#e34c26"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 84805,
+              "node": {
+                "name": "HTML"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "language-of-love",
+        "description": "Interactive 3D Three.js rose sculpted from 22,186 'I love you' sentences across 117 languages",
+        "url": "https://github.com/DevilRexxx/language-of-love",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "primaryLanguage": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 50348,
+              "node": {
+                "name": "JavaScript"
+              }
+            },
+            {
+              "size": 4190,
+              "node": {
+                "name": "CSS"
+              }
+            },
+            {
+              "size": 952,
+              "node": {
+                "name": "HTML"
+              }
+            }
+          ]
+        }
+      }
+    ]
   },
   "contributionsCollection": {
-    "totalCommitContributions": 201,
+    "totalCommitContributions": 214,
     "totalIssueContributions": 0,
     "totalPullRequestContributions": 0,
     "totalPullRequestReviewContributions": 0,
     "restrictedContributionsCount": 0,
     "contributionCalendar": {
-      "totalContributions": 227,
+      "totalContributions": 243,
       "weeks": [
         {
           "contributionDays": [
@@ -2930,9 +3134,14 @@
               "weekday": 1
             },
             {
-              "contributionCount": 5,
+              "contributionCount": 17,
               "date": "2026-12-15",
               "weekday": 2
+            },
+            {
+              "contributionCount": 4,
+              "date": "2026-12-16",
+              "weekday": 3
             }
           ]
         }
