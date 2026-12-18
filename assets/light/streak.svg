@@ -422,6 +422,7 @@
   <rect class="b21" x="643.6" y="91.2" width="9.2" height="9.2" rx="1.8" fill="#7c3aed"/>
   <rect class="b2" x="643.6" y="102.8" width="9.2" height="9.2" rx="1.8" fill="#d8b4fe"/>
   <rect x="643.6" y="114.4" width="9.2" height="9.2" rx="1.8" fill="#efe8fc"/>
+  <rect x="643.6" y="126.0" width="9.2" height="9.2" rx="1.8" fill="#efe8fc"/>
   <text x="52" y="170" fill="#9c88c4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">Less</text>
   <rect x="82" y="162" width="9" height="9" rx="1.8" fill="#efe8fc"/>
   <rect x="95" y="162" width="9" height="9" rx="1.8" fill="#d8b4fe"/>
@@ -433,7 +434,7 @@
   <text x="696" y="68" fill="#a21caf" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="800">243</text>
   <text x="696" y="84" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">total contributions</text>
   <line x1="696" y1="94" x2="878" y2="94" stroke="#e2d4fc" stroke-width="1" opacity="0.6"/>
-  <text x="696" y="114" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="800">2 days</text>
+  <text x="696" y="114" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="800">0 days</text>
   <text x="696" y="130" fill="#64508f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11">current streak</text>
   <line x1="696" y1="140" x2="878" y2="140" stroke="#e2d4fc" stroke-width="1" opacity="0.6"/>
   <text x="696" y="160" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="800">7 days</text>

@@ -107,7 +107,7 @@
         "stargazerCount": 0,
         "forkCount": 0,
         "isPrivate": false,
-        "pushedAt": "2026-12-16T10:59:33Z",
+        "pushedAt": "2026-12-17T04:39:52Z",
         "primaryLanguage": {
           "name": "Python",
           "color": "#3572A5"
@@ -1075,6 +1075,27 @@
             },
             {
               "size": 952,
+              "node": {
+                "name": "HTML"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "sparkle-rose-bouquet",
+        "description": null,
+        "url": "https://github.com/DevilRexxx/sparkle-rose-bouquet",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "primaryLanguage": {
+          "name": "HTML",
+          "color": "#e34c26"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 55114,
               "node": {
                 "name": "HTML"
               }
@@ -3147,6 +3168,11 @@
               "contributionCount": 0,
               "date": "2026-12-17",
               "weekday": 4
+            },
+            {
+              "contributionCount": 0,
+              "date": "2026-12-18",
+              "weekday": 5
             }
           ]
         }
