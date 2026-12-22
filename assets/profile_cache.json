@@ -15,6 +15,30 @@
     "totalCount": 32,
     "nodes": [
       {
+        "name": "her-garden",
+        "description": "She loves flowers, so I coded her a garden that never wilts \u2014 Three.js 3D meadow with 200K grass blades, 950+ day/night flowers & fireflies",
+        "url": "https://github.com/DevilRexxx/her-garden",
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "isPrivate": false,
+        "pushedAt": "2026-12-18T09:39:58Z",
+        "primaryLanguage": {
+          "name": "HTML",
+          "color": "#e34c26"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 94506,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
         "name": "code-bouquet",
         "description": "Sending digital flowers that never wilt \u2014 built purely out of code. 3D ASCII-mosaic bouquet in pure HTML5 Canvas.",
         "url": "https://github.com/DevilRexxx/code-bouquet",
@@ -30,30 +54,6 @@
           "edges": [
             {
               "size": 88014,
-              "node": {
-                "name": "HTML",
-                "color": "#e34c26"
-              }
-            }
-          ]
-        }
-      },
-      {
-        "name": "her-garden",
-        "description": "She loves flowers, so I coded her a garden that never wilts \u2014 Three.js 3D meadow with 200K grass blades, 950+ day/night flowers & fireflies",
-        "url": "https://github.com/DevilRexxx/her-garden",
-        "stargazerCount": 0,
-        "forkCount": 0,
-        "isPrivate": false,
-        "pushedAt": "2026-12-18T09:39:58Z",
-        "primaryLanguage": {
-          "name": "HTML",
-          "color": "#e34c26"
-        },
-        "languages": {
-          "edges": [
-            {
-              "size": 94506,
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
@@ -155,7 +155,7 @@
         "stargazerCount": 0,
         "forkCount": 0,
         "isPrivate": false,
-        "pushedAt": "2026-12-20T03:40:17Z",
+        "pushedAt": "2026-12-21T03:57:38Z",
         "primaryLanguage": {
           "name": "Python",
           "color": "#3572A5"
@@ -3201,6 +3201,11 @@
               "contributionCount": 0,
               "date": "2026-12-21",
               "weekday": 1
+            },
+            {
+              "contributionCount": 0,
+              "date": "2026-12-22",
+              "weekday": 2
             }
           ]
         }
