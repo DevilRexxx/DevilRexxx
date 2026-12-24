@@ -422,6 +422,7 @@
   <rect x="643.6" y="79.6" width="9.2" height="9.2" rx="1.8" fill="#efe8fc"/>
   <rect x="643.6" y="91.2" width="9.2" height="9.2" rx="1.8" fill="#efe8fc"/>
   <rect x="643.6" y="102.8" width="9.2" height="9.2" rx="1.8" fill="#efe8fc"/>
+  <rect x="643.6" y="114.4" width="9.2" height="9.2" rx="1.8" fill="#efe8fc"/>
   <text x="52" y="170" fill="#9c88c4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">Less</text>
   <rect x="82" y="162" width="9" height="9" rx="1.8" fill="#efe8fc"/>
   <rect x="95" y="162" width="9" height="9" rx="1.8" fill="#d8b4fe"/>
