@@ -12,7 +12,7 @@
     "totalCount": 1
   },
   "repositories": {
-    "totalCount": 32,
+    "totalCount": 34,
     "nodes": [
       {
         "name": "her-garden",
@@ -30,6 +30,82 @@
           "edges": [
             {
               "size": 94506,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "anime-cartoon-song-video",
+        "description": "Anime/Cartoon song video Gemini skill \u2014 zero-dependency 2D Canvas anime lyric video engine (Sakura + Night Neon), 1080x1920@30fps, watermark-free",
+        "url": "https://github.com/DevilRexxx/anime-cartoon-song-video",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "isPrivate": false,
+        "pushedAt": "2026-12-28T19:35:48Z",
+        "primaryLanguage": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 153179,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 11144,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            },
+            {
+              "size": 1810,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "voxel-song-video",
+        "description": "Watermark-free Gemini skill: turn any song into a 9:16 3D voxel lyric music video",
+        "url": "https://github.com/DevilRexxx/voxel-song-video",
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "isPrivate": false,
+        "pushedAt": "2026-12-28T19:11:01Z",
+        "primaryLanguage": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 10784,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 4164,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            },
+            {
+              "size": 1655,
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
@@ -155,7 +231,7 @@
         "stargazerCount": 0,
         "forkCount": 0,
         "isPrivate": false,
-        "pushedAt": "2026-12-27T04:19:59Z",
+        "pushedAt": "2026-12-28T04:48:23Z",
         "primaryLanguage": {
           "name": "Python",
           "color": "#3572A5"
@@ -1154,13 +1230,13 @@
     ]
   },
   "contributionsCollection": {
-    "totalCommitContributions": 212,
+    "totalCommitContributions": 215,
     "totalIssueContributions": 0,
     "totalPullRequestContributions": 0,
     "totalPullRequestReviewContributions": 0,
     "restrictedContributionsCount": 0,
     "contributionCalendar": {
-      "totalContributions": 242,
+      "totalContributions": 247,
       "weeks": [
         {
           "contributionDays": [
@@ -3198,9 +3274,14 @@
               "weekday": 0
             },
             {
-              "contributionCount": 0,
+              "contributionCount": 2,
               "date": "2026-12-28",
               "weekday": 1
+            },
+            {
+              "contributionCount": 3,
+              "date": "2026-12-29",
+              "weekday": 2
             }
           ]
         }
